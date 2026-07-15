@@ -1,0 +1,9 @@
+[build]
+builder = "nixpacks"
+
+[[services]]
+name = "daily-lines"
+
+[[services.cronJobs]]
+schedule = "0 9 * * *"
+command = "python daily_open_tickets.py"
