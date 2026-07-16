@@ -1,10 +1,5 @@
 [build]
 builder = "nixpacks"
 
-[[services]]
-name = "daily-lines"
+[deploy]
 startCommand = "python publish_dashboard.py"
-
-[[services.cronJobs]]
-schedule = "0 9 * * *"
-command = "python publish_dashboard.py"

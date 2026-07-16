@@ -13,12 +13,15 @@ Support (Line-1, Line-2, Line 3 Инженеры/DEV/Infra), классифиц�
 | `NETLIFY_TOKEN` | Personal Access Token из Netlify (User settings → Applications) |
 | `NETLIFY_SITE_ID` | ID сайта Netlify, на который публикуется снимок |
 
-## Расписание (Railway → cron, см. railway.toml)
+## Расписание (Railway → Settings → Cron)
 
 ```
 0 9 * * *
 ```
-= каждый день в 09:00 (таймзона Railway).
+= каждый день в 09:00 UTC.
+
+Расписание задаётся в Railway UI (Settings → Cron), а не в railway.toml —
+`railway.toml` здесь содержит только `startCommand` для обычного деплоя.
 
 ## Как это работает
 
