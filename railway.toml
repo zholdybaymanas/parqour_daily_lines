@@ -3,6 +3,7 @@ builder = "nixpacks"
 
 [[services]]
 name = "daily-lines"
+startCommand = "python publish_dashboard.py"
 
 [[services.cronJobs]]
 schedule = "0 9 * * *"
