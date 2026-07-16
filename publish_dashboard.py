@@ -34,7 +34,7 @@ NAME_MAP = {
 }
 
 STRATEGIC_KEYWORDS = [
-    "almaty towers", "aport east", "aport west", "carcity", "shm citymall",
+    "aport east", "aport west", "carcity", "shm citymall",
     "mega alma-ata", "mega park", "mega planet", "mega silkway", "villa dei fiori",
     "аэропорт алматы", "аэропорт нур-султан", "караганды аэропорт",
     "аэропорт коркыт", "москва, спб", "бакорда", "астана. боровое",
